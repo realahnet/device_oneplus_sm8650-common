@@ -645,9 +645,7 @@ $(call soong_config_set,qti_thermal,netlink,true)
 # Touch
 PRODUCT_PACKAGES += \
     TouchGestures \
-    touchDaemon \
-    vendor.lineage.touch@1.0-service.oplus \
-    vendor.oplus.hardware.touch@2.0-service
+    vendor.lineage.touch@1.0-service.oplus
 
 $(call soong_config_set,OPLUS_LINEAGE_TOUCH_HAL,INCLUDE_DIR,$(LOCAL_PATH)/touch/include)
 
